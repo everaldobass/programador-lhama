@@ -9,4 +9,8 @@
 - source .venv/bin/activate
 
 ### Remake
-- 01 - introdução
+- 01 - Introdução
+- 02 - Introdução Teórica
+- 03 - Conceitos básicos
+- 04 - Métodos privados
+- 05 - Getters/Setters - Encapulsamentos

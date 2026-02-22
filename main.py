@@ -5,6 +5,6 @@
 # Estudent - Everaldo do Nascimento
 # Site: https://youtu.be/iCaB60i9hrg?si=s_yXglU9aham7Uzb
 #########################################################
-import src.fundamentos.primeiro
+import src.aula2.metodos_privados
 
 
